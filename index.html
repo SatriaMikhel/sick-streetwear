@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to content</a>
 <div class="topbar"><span>EST. 2025</span><span>FEELING SICK?</span><span>BLACK / WHITE / NOTHING ELSE</span><span>DROP 01 / LIMITED</span></div>
 <header class="nav" id="siteNav">
   <button class="hamb" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
@@ -21,7 +22,8 @@
 </header>
 <div class="drawer" id="drawer" aria-hidden="true"><a href="#shop">SHOP</a><a href="#story">STORY</a><a href="#journal">JOURNAL</a><a href="#napoleon">OUTERWEAR</a><a href="#about">ABOUT</a></div>
 
-<main id="top">
+<main id="top" tabindex="-1">
+<div class="demo-notice">PORTFOLIO CONCEPT / SHOPPING DEMO — NO ORDERS OR PAYMENTS ARE PROCESSED.</div>
 <section class="hero" aria-labelledby="heroTitle">
   <div class="hero-image"><img fetchpriority="high" decoding="async" src="assets/hero-editorial.webp" alt="SICK streetwear editorial campaign"></div>
   <div class="hero-overlay"></div>
@@ -109,17 +111,18 @@
 
 <section class="identity"><div class="id-image"><img loading="lazy" decoding="async" src="assets/brand-kit.webp" alt="SICK brand identity board"></div><div class="id-copy"><p class="micro">08 / IDENTITY</p><h2>SICK<br><em>BY DESIGN.</em></h2><img class="ck" src="assets/logo-ck-white.png" alt="CK monogram"><p class="lead">THE WORDMARK CARRIES THE ATTITUDE. THE CK MONOGRAM CARRIES THE IDENTITY. ONE SYSTEM, FROM A BACK PRINT TO A TWO-CENTIMETER LABEL.</p></div></section>
 
-<section class="newsletter" id="newsletter"><p class="micro">09 / JOIN THE CULT</p><h2>STAY<br><em>SICK.</em></h2><p>EARLY ACCESS / LIMITED DROPS / NO SPAM.</p><form id="newsletterForm" novalidate><input type="email" placeholder="ENTER EMAIL ADDRESS" aria-label="Email address" required><button type="submit">JOIN ↗</button></form><div id="success">YOU'RE IN. STAY SICK.</div></section>
+<section class="newsletter" id="newsletter"><p class="micro">09 / JOIN THE CULT</p><h2>STAY<br><em>SICK.</em></h2><p>NEWSLETTER CONCEPT / DEMO ONLY / NO EMAIL IS COLLECTED.</p><form id="newsletterForm" novalidate><input type="email" placeholder="ENTER EMAIL ADDRESS" aria-label="Email address" required><button type="submit">JOIN ↗</button></form><div id="success" role="status">DEMO COMPLETE — EMAIL WAS NOT STORED OR SUBMITTED.</div></section>
 </main>
 
 <div class="mobile-shop" id="mobileShop"><a href="#shop">SHOP DROP 01 <span>↗</span></a></div>
-<footer id="about"><div class="foot-brand"><img src="assets/logo-sick.png" alt="SICK"><p>FEELING SICK?</p></div><div><b>SHOP</b><a href="#shop">ALL PRODUCTS</a><a href="#shop">NEW DROP</a><a href="#shop">GOODS</a></div><div><b>SUPPORT</b><a href="#">SHIPPING</a><a href="#">RETURNS</a><a href="#">CONTACT</a></div><div><b>FOLLOW</b><a href="#">INSTAGRAM ↗</a><a href="#">TIKTOK ↗</a></div><div class="copy">© 2025 SICK STREETWEAR. ALL RIGHTS RESERVED.</div></footer>
+<footer id="about"><div class="foot-brand"><img src="assets/logo-sick.png" alt="SICK"><p>FEELING SICK?</p></div><div><b>SHOP</b><a href="#shop">ALL PRODUCTS</a><a href="#shop">NEW DROP</a><a href="#shop">GOODS</a></div><div><b>SUPPORT</b><span class="unavailable">SHIPPING · NOT AVAILABLE IN DEMO</span><span class="unavailable">RETURNS · NOT AVAILABLE IN DEMO</span><span class="unavailable">CONTACT · NOT AVAILABLE IN DEMO</span></div><div><b>FOLLOW</b><span class="unavailable">INSTAGRAM ↗ · NOT AVAILABLE IN DEMO</span><span class="unavailable">TIKTOK ↗ · NOT AVAILABLE IN DEMO</span></div><div class="copy">© 2025 SICK STREETWEAR. ALL RIGHTS RESERVED.</div></footer>
 
-<aside class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="cart-head"><div><p class="micro">BAG / <span id="cartQty">0</span> ITEMS</p><h2>YOUR<br><em>BAG.</em></h2></div><button id="closeCart" aria-label="Close bag">×</button></div><div class="cart-items" id="cartItems"><p class="empty-cart">YOUR BAG IS EMPTY.</p></div><div class="cart-foot"><div><span>SUBTOTAL</span><strong id="cartTotal">IDR 0</strong></div><button class="btn" id="checkoutBtn">CHECKOUT <b>↗</b></button><small>DEMO CHECKOUT — CONNECT PAYMENT / INVENTORY FOR PRODUCTION.</small></div></aside><div class="cart-backdrop" id="cartBackdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping bag" aria-hidden="true" inert><div class="cart-head"><div><p class="micro">BAG / <span id="cartQty">0</span> ITEMS</p><h2>YOUR<br><em>BAG.</em></h2></div><button id="closeCart" aria-label="Close bag">×</button></div><div class="cart-items" id="cartItems"><p class="empty-cart">YOUR BAG IS EMPTY.</p></div><div class="cart-foot"><div><span>SUBTOTAL</span><strong id="cartTotal">IDR 0</strong></div><button class="btn" id="checkoutBtn">PREVIEW CHECKOUT →</button><small>DEMO CHECKOUT — CONNECT PAYMENT / INVENTORY FOR PRODUCTION.</small></div></aside><div class="cart-backdrop" id="cartBackdrop"></div>
 
-<div class="modal" id="modal" aria-hidden="true"><div class="modal-inner"><button class="close" id="closeModal" aria-label="Close product details">×</button><div class="modal-gallery" id="modalGallery"></div><div class="modal-info"><p class="micro">SICK / DROP 01</p><h2 id="modalTitle"></h2><strong id="modalPrice"></strong><p id="modalDesc"></p><div class="modal-size-label">SELECT SIZE</div><div class="modal-sizes" id="modalSizes"></div><button class="btn light" id="modalAdd">ADD TO BAG <b>↗</b></button><div class="modal-notes"><span>HEAVYWEIGHT MATERIAL</span><span>SECURE CHECKOUT</span><span>RETURNS POLICY</span></div></div></div></div>
-<div class="article-modal" id="articleModal" aria-hidden="true"><div class="article-modal-inner"><button class="article-close" id="closeArticle" aria-label="Close article">×</button><div class="article-modal-image"><img id="articleModalImage" src="" alt=""></div><div class="article-modal-copy"><p class="micro" id="articleModalKicker"></p><h2 id="articleModalTitle"></h2><p class="article-modal-deck" id="articleModalDeck"></p><div class="article-modal-body" id="articleModalBody"></div><div class="article-modal-specs" id="articleModalSpecs"></div></div></div></div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true" inert><div class="modal-inner"><button class="close" id="closeModal" aria-label="Close product details">×</button><div class="modal-gallery" id="modalGallery"></div><div class="modal-info"><p class="micro">SICK / DROP 01</p><h2 id="modalTitle"></h2><strong id="modalPrice"></strong><p id="modalDesc"></p><div class="modal-size-label">SELECT SIZE</div><div class="modal-sizes" id="modalSizes"></div><button class="btn light" id="modalAdd">ADD TO BAG <b>↗</b></button><div class="modal-notes"><span>HEAVYWEIGHT MATERIAL</span><span>SECURE CHECKOUT</span><span>RETURNS POLICY</span></div></div></div></div>
+<div class="article-modal" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle" aria-hidden="true" inert><div class="article-modal-inner"><button class="article-close" id="closeArticle" aria-label="Close article">×</button><div class="article-modal-image"><img id="articleModalImage" src="" alt=""></div><div class="article-modal-copy"><p class="micro" id="articleModalKicker"></p><h2 id="articleModalTitle"></h2><p class="article-modal-deck" id="articleModalDeck"></p><div class="article-modal-body" id="articleModalBody"></div><div class="article-modal-specs" id="articleModalSpecs"></div></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite" role="status" aria-live="polite"></div>
+<script src="cart-state.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
